@@ -1,0 +1,5 @@
+{
+  "ReturnProfile": "Conservative",
+  "VolatilityProfile": "Moderate",
+  "NumberOfTrials": 1000
+}

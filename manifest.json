@@ -1,0 +1,100 @@
+{
+  "formatVersion": 1,
+  "version": "20261210-1",
+  "publishedDate": "2026-12-10",
+  "source": {
+    "repository": "william-trout/Retirement",
+    "commit": "fb05b89e3cb0acd1994514838e2eb7929d5caa08",
+    "path": "Retirement.Api/Data"
+  },
+  "files": [
+    {
+      "path": "Government/ACAContributionTable.json",
+      "gitBlobSha": "840f0f10939ed8d2c5f45425309d9b5d84f54033"
+    },
+    {
+      "path": "Government/ACAPremiumTable.json",
+      "gitBlobSha": "bd164e8455e031d606bf0a864bd2a0c3da445615",
+      "status": "placeholder"
+    },
+    {
+      "path": "Government/FPLTable.json",
+      "gitBlobSha": "7081329386120d62cfff7af25ade8de0e4e3ce75"
+    },
+    {
+      "path": "Government/FicaRateTable.json",
+      "gitBlobSha": "ec6096e9af06850ce6f1b3280c0ef43a9fd6dd9d"
+    },
+    {
+      "path": "Government/IRMAATable.json",
+      "gitBlobSha": "c51ca058d9177c7e968afad057d0df6854618a1d"
+    },
+    {
+      "path": "Government/MedicareAdditionalTaxThresholdTable.json",
+      "gitBlobSha": "e6e14a6cd4943e429fb944eaadb0fa8b28dee715"
+    },
+    {
+      "path": "Government/NIITTable.json",
+      "gitBlobSha": "f07782fe75d46fda605592b1a0b975281eff2368"
+    },
+    {
+      "path": "Government/QcdMaxTable.json",
+      "gitBlobSha": "d730ac9f814ea9da46bbfa8ba8952b8864fec477"
+    },
+    {
+      "path": "Government/RMDTable.json",
+      "gitBlobSha": "5e10d8cbfe23d9a503d98a616244482cb34d27f3"
+    },
+    {
+      "path": "Government/SocialSecurityIncomeCalculator.json",
+      "gitBlobSha": "53cba391e6a4a78b8197cf5ce65a4a01a1a924ee"
+    },
+    {
+      "path": "Government/SocialSecurityWageBaseTable.json",
+      "gitBlobSha": "fd98673870e7ed6eec4bb04a54e5df9c4a673287"
+    },
+    {
+      "path": "Government/SsiTaxThresholdTable.json",
+      "gitBlobSha": "afafd0b97dcec9cd29e61ab71e7b87a47cedd85a"
+    },
+    {
+      "path": "Government/StandardDeductionTable.json",
+      "gitBlobSha": "574eb40ecf17a722ee11b85761d43b6a8472e9d8"
+    },
+    {
+      "path": "Government/StateTaxTable.json",
+      "gitBlobSha": "2ad6991f3fb71c2b10df2f7567f6095da57252ea"
+    },
+    {
+      "path": "Government/TaxBracketsTable.json",
+      "gitBlobSha": "7208f01350e2db755811d3ca01b7fad9221acf8a"
+    },
+    {
+      "path": "Inputs/InflationTable.json",
+      "gitBlobSha": "f1a5f556958b4ededd49b7cf9163d7f1e3b82afd"
+    },
+    {
+      "path": "Inputs/MonteCarloOptions.json",
+      "gitBlobSha": "3b4857b855c96b46101287400bab0115afa641f4"
+    },
+    {
+      "path": "Inputs/ReturnCurve.json",
+      "gitBlobSha": "eb997cbaed980050fd19b8e53fd3bf2b564beef1"
+    },
+    {
+      "path": "Strategy/MonteCarloSettings.json",
+      "gitBlobSha": "b292c214734e45957cf9750c03c0df2476019688",
+      "sourceGitBlobSha": "1afafd099bdc47d3bb64eaa466a85b667f26fe0a",
+      "note": "Removed one inline comment for strict JSON; values unchanged."
+    },
+    {
+      "path": "Strategy/RothConversionStrategies.json",
+      "gitBlobSha": "f66e34aac47d85107ed7d0266893e2523993ac27"
+    }
+  ],
+  "notes": [
+    "Imported Troutfin reference snapshot; not independently verified against government publications.",
+    "Review SocialSecurityWageBaseTable.json (2026 WageBase 174900) versus SocialSecurityIncomeCalculator.json (TaxableMax 184500).",
+    "ACAPremiumTable.json is a placeholder, not usable premium data."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "None": " 0-Roth Conversions will not be performed.",
+  "BracketFill": " 1-Fills your current marginal tax bracket up to its ceiling.",
+  "BracketFill_IRMAA": " 2-Fills the tax bracket but stops early if approaching an IRMAA tier.",
+  "BracketFill_ACA_Ignore": " 3-Fills the tax bracket while ignoring ACA subsidy cliffs entirely.",
+  "BracketFill_IgnoreAllLimits": " 4-Fills tax brackets aggressively and ignores all limits, including IRMAA and ACA.",
+  "IRMAA_TargetTier": " 5-Converts only up to the user‑selected IRMAA tier threshold.",
+  "IRMAA_Ignore": " 6-Ignores IRMAA entirely and converts based solely on tax bracket headroom.",
+  "RMD_Only": " 7-Converts only the Required Minimum Distribution (RMD) amount.",
+  "RMD_PlusBracket": " 8-Converts the RMD amount plus any remaining tax bracket headroom.",
+  "PreSocialSecurity": " 9-Converts aggressively before Social Security begins, then tapers off.",
+  "PreRMD": "10-Converts aggressively before RMD age, then reduces conversions afterward.",
+  "TargetRothBalance": "11-Converts until the Roth balance reaches a target percentage of total assets.",
+  "SmoothSpending": "12-Converts in a way that stabilizes annual spendable income across years."
+}

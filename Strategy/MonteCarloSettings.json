@@ -1,0 +1,88 @@
+{
+  "ReturnProfiles": [
+    {
+      "Name": "Guarded",
+      "Mean": 0.03
+    },
+    {
+      "Name": "Conservative",
+      "Mean": 0.05
+    },
+    {
+      "Name": "Moderate",
+      "Mean": 0.06
+    },
+    {
+      "Name": "Growth",
+      "Mean": 0.07
+    },
+    {
+      "Name": "Aggressive",
+      "Mean": 0.08
+    }
+  ],
+
+  "VolatilityProfiles": [
+    {
+      "Name": "Stable",
+      "StdDev": 0.035
+    },
+    {
+      "Name": "Moderate",
+      "StdDev": 0.05
+    },
+    {
+      "Name": "Uncertain",
+      "StdDev": 0.07
+    },
+    {
+      "Name": "Volatile",
+      "StdDev": 0.09
+    },
+    {
+      "Name": "Turbulent",
+      "StdDev": 0.10
+    }
+  ],
+
+  "InflationScenarios": [
+    {
+      "Name": "Low",
+      "Rates": {
+        "CpiU": 0.0150,
+        "Cola": 0.0130,
+        "CboCpiU": 0.0125,
+        "Medical": 0.0300
+      }
+    },
+    {
+      "Name": "Standard",
+      "Rates": {
+        "CpiU": 0.0250,
+        "Cola": 0.0230,
+        "CboCpiU": 0.0225,
+        "Medical": 0.0500
+      }
+    },
+    {
+      "Name": "High",
+      "Rates": {
+        "CpiU": 0.0500,
+        "Cola": 0.0480,
+        "CboCpiU": 0.0475,
+        "Medical": 0.0800
+      }
+
+    },
+    {
+      "Name": "Shock",
+      "Rates": {
+        "CpiU": 0.1000,
+        "Cola": 0.0950,
+        "CboCpiU": 0.0975,
+        "Medical": 0.1500
+      },
+      "ShockYears": 5
+    }
+  ]
+}
