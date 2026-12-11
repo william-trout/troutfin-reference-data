@@ -2,9 +2,9 @@
 
 Public, static reference data for My Financial Project (MFP) and Troutfin. No budget files, personal settings, household inputs or financial records belong here.
 
-## Initial snapshot: 20261210-1
+## Current snapshot: 20261210-2
 
-Imported from [Retirement.Api/Data](https://github.com/william-trout/Retirement/tree/fb05b89e3cb0acd1994514838e2eb7929d5caa08/Retirement.Api/Data). Includes 15 government reference files, 3 economic/simulation defaults, and 2 strategy files. Personal or example household inputs (General.json, IncomeTable.json, ExpenseTable.json) are deliberately excluded.
+Imported from [Retirement.Api/Data](https://github.com/william-trout/Retirement/tree/fb05b89e3cb0acd1994514838e2eb7929d5caa08/Retirement.Api/Data). Includes 14 government reference files, 3 economic/simulation defaults, and 2 strategy files. Personal or example household inputs (General.json, IncomeTable.json, ExpenseTable.json) are deliberately excluded.
 
 - Government/: tax, Social Security, Medicare, RMD and related reference tables
 - Inputs/: default inflation, investment return and Monte Carlo options
@@ -14,8 +14,8 @@ The files are intended to be served by GitHub Pages at https://william-trout.git
 
 ## Review items
 
-- This is an import of the existing Troutfin data, not an independent validation of its accuracy or completeness.
-- The 2026 Social Security wage base table says 174900; the calculator's taxable maximum says 184500. Both retained as-is pending review.
+- Except for the consolidated Social Security table, this is an import of existing Troutfin data, not an independent validation of its accuracy or completeness.
+- `Government/SocialSecurityTable.json` replaces both old Social Security calculator and wage-base files. It includes official annual values for 1979–2027 from [SSA PIA bend points](https://www.ssa.gov/oact/cola/bendpoints.html) and [SSA contribution and benefit bases](https://www.ssa.gov/oact/cola/cbb.html). The 2026 wage base is 184500 and the 2027 wage base is 192300. Bend points are eligibility-year values; the current MFP approximate calculator uses current-year parameters to match its reference-dollar methodology, not a complete historical earnings calculation. The Retirement C# project has not been migrated.
 - The ACA premium table is only a zero-premium placeholder and must not be treated as actual premium data.
 - MonteCarloSettings.json had a single inline comment removed to permit standard browser JSON parsing. ShockYears remains 5. In the original comment, values below 1 represent a proportion; otherwise they represent actual years, after which rates return to Standard.
 

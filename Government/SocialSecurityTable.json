@@ -1,0 +1,296 @@
+[
+  {
+    "Year": 1979,
+    "BendPoint1": 180,
+    "BendPoint2": 1085,
+    "WageBase": 22900
+  },
+  {
+    "Year": 1980,
+    "BendPoint1": 194,
+    "BendPoint2": 1171,
+    "WageBase": 25900
+  },
+  {
+    "Year": 1981,
+    "BendPoint1": 211,
+    "BendPoint2": 1274,
+    "WageBase": 29700
+  },
+  {
+    "Year": 1982,
+    "BendPoint1": 230,
+    "BendPoint2": 1388,
+    "WageBase": 32400
+  },
+  {
+    "Year": 1983,
+    "BendPoint1": 254,
+    "BendPoint2": 1528,
+    "WageBase": 35700
+  },
+  {
+    "Year": 1984,
+    "BendPoint1": 267,
+    "BendPoint2": 1612,
+    "WageBase": 37800
+  },
+  {
+    "Year": 1985,
+    "BendPoint1": 280,
+    "BendPoint2": 1691,
+    "WageBase": 39600
+  },
+  {
+    "Year": 1986,
+    "BendPoint1": 297,
+    "BendPoint2": 1790,
+    "WageBase": 42000
+  },
+  {
+    "Year": 1987,
+    "BendPoint1": 310,
+    "BendPoint2": 1866,
+    "WageBase": 43800
+  },
+  {
+    "Year": 1988,
+    "BendPoint1": 319,
+    "BendPoint2": 1922,
+    "WageBase": 45000
+  },
+  {
+    "Year": 1989,
+    "BendPoint1": 339,
+    "BendPoint2": 2044,
+    "WageBase": 48000
+  },
+  {
+    "Year": 1990,
+    "BendPoint1": 356,
+    "BendPoint2": 2145,
+    "WageBase": 51300
+  },
+  {
+    "Year": 1991,
+    "BendPoint1": 370,
+    "BendPoint2": 2230,
+    "WageBase": 53400
+  },
+  {
+    "Year": 1992,
+    "BendPoint1": 387,
+    "BendPoint2": 2333,
+    "WageBase": 55500
+  },
+  {
+    "Year": 1993,
+    "BendPoint1": 401,
+    "BendPoint2": 2420,
+    "WageBase": 57600
+  },
+  {
+    "Year": 1994,
+    "BendPoint1": 422,
+    "BendPoint2": 2545,
+    "WageBase": 60600
+  },
+  {
+    "Year": 1995,
+    "BendPoint1": 426,
+    "BendPoint2": 2567,
+    "WageBase": 61200
+  },
+  {
+    "Year": 1996,
+    "BendPoint1": 437,
+    "BendPoint2": 2635,
+    "WageBase": 62700
+  },
+  {
+    "Year": 1997,
+    "BendPoint1": 455,
+    "BendPoint2": 2741,
+    "WageBase": 65400
+  },
+  {
+    "Year": 1998,
+    "BendPoint1": 477,
+    "BendPoint2": 2875,
+    "WageBase": 68400
+  },
+  {
+    "Year": 1999,
+    "BendPoint1": 505,
+    "BendPoint2": 3043,
+    "WageBase": 72600
+  },
+  {
+    "Year": 2000,
+    "BendPoint1": 531,
+    "BendPoint2": 3202,
+    "WageBase": 76200
+  },
+  {
+    "Year": 2001,
+    "BendPoint1": 561,
+    "BendPoint2": 3381,
+    "WageBase": 80400
+  },
+  {
+    "Year": 2002,
+    "BendPoint1": 592,
+    "BendPoint2": 3567,
+    "WageBase": 84900
+  },
+  {
+    "Year": 2003,
+    "BendPoint1": 606,
+    "BendPoint2": 3653,
+    "WageBase": 87000
+  },
+  {
+    "Year": 2004,
+    "BendPoint1": 612,
+    "BendPoint2": 3689,
+    "WageBase": 87900
+  },
+  {
+    "Year": 2005,
+    "BendPoint1": 627,
+    "BendPoint2": 3779,
+    "WageBase": 90000
+  },
+  {
+    "Year": 2006,
+    "BendPoint1": 656,
+    "BendPoint2": 3955,
+    "WageBase": 94200
+  },
+  {
+    "Year": 2007,
+    "BendPoint1": 680,
+    "BendPoint2": 4100,
+    "WageBase": 97500
+  },
+  {
+    "Year": 2008,
+    "BendPoint1": 711,
+    "BendPoint2": 4288,
+    "WageBase": 102000
+  },
+  {
+    "Year": 2009,
+    "BendPoint1": 744,
+    "BendPoint2": 4483,
+    "WageBase": 106800
+  },
+  {
+    "Year": 2010,
+    "BendPoint1": 761,
+    "BendPoint2": 4586,
+    "WageBase": 106800
+  },
+  {
+    "Year": 2011,
+    "BendPoint1": 749,
+    "BendPoint2": 4517,
+    "WageBase": 106800
+  },
+  {
+    "Year": 2012,
+    "BendPoint1": 767,
+    "BendPoint2": 4624,
+    "WageBase": 110100
+  },
+  {
+    "Year": 2013,
+    "BendPoint1": 791,
+    "BendPoint2": 4768,
+    "WageBase": 113700
+  },
+  {
+    "Year": 2014,
+    "BendPoint1": 816,
+    "BendPoint2": 4917,
+    "WageBase": 117000
+  },
+  {
+    "Year": 2015,
+    "BendPoint1": 826,
+    "BendPoint2": 4980,
+    "WageBase": 118500
+  },
+  {
+    "Year": 2016,
+    "BendPoint1": 856,
+    "BendPoint2": 5157,
+    "WageBase": 118500
+  },
+  {
+    "Year": 2017,
+    "BendPoint1": 885,
+    "BendPoint2": 5336,
+    "WageBase": 127200
+  },
+  {
+    "Year": 2018,
+    "BendPoint1": 895,
+    "BendPoint2": 5397,
+    "WageBase": 128400
+  },
+  {
+    "Year": 2019,
+    "BendPoint1": 926,
+    "BendPoint2": 5583,
+    "WageBase": 132900
+  },
+  {
+    "Year": 2020,
+    "BendPoint1": 960,
+    "BendPoint2": 5785,
+    "WageBase": 137700
+  },
+  {
+    "Year": 2021,
+    "BendPoint1": 996,
+    "BendPoint2": 6002,
+    "WageBase": 142800
+  },
+  {
+    "Year": 2022,
+    "BendPoint1": 1024,
+    "BendPoint2": 6172,
+    "WageBase": 147000
+  },
+  {
+    "Year": 2023,
+    "BendPoint1": 1115,
+    "BendPoint2": 6721,
+    "WageBase": 160200
+  },
+  {
+    "Year": 2024,
+    "BendPoint1": 1174,
+    "BendPoint2": 7078,
+    "WageBase": 168600
+  },
+  {
+    "Year": 2025,
+    "BendPoint1": 1226,
+    "BendPoint2": 7391,
+    "WageBase": 176100
+  },
+  {
+    "Year": 2026,
+    "BendPoint1": 1286,
+    "BendPoint2": 7749,
+    "WageBase": 184500
+  },
+  {
+    "Year": 2027,
+    "BendPoint1": 1340,
+    "BendPoint2": 8077,
+    "WageBase": 192300
+  }
+]

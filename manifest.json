@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "version": "20261210-1",
+  "version": "20261210-2",
   "publishedDate": "2026-12-10",
   "source": {
     "repository": "william-trout/Retirement",
@@ -18,12 +18,12 @@
       "status": "placeholder"
     },
     {
-      "path": "Government/FPLTable.json",
-      "gitBlobSha": "7081329386120d62cfff7af25ade8de0e4e3ce75"
-    },
-    {
       "path": "Government/FicaRateTable.json",
       "gitBlobSha": "ec6096e9af06850ce6f1b3280c0ef43a9fd6dd9d"
+    },
+    {
+      "path": "Government/FPLTable.json",
+      "gitBlobSha": "7081329386120d62cfff7af25ade8de0e4e3ce75"
     },
     {
       "path": "Government/IRMAATable.json",
@@ -46,12 +46,13 @@
       "gitBlobSha": "5e10d8cbfe23d9a503d98a616244482cb34d27f3"
     },
     {
-      "path": "Government/SocialSecurityIncomeCalculator.json",
-      "gitBlobSha": "53cba391e6a4a78b8197cf5ce65a4a01a1a924ee"
-    },
-    {
-      "path": "Government/SocialSecurityWageBaseTable.json",
-      "gitBlobSha": "fd98673870e7ed6eec4bb04a54e5df9c4a673287"
+      "path": "Government/SocialSecurityTable.json",
+      "gitBlobSha": "d369476c5ffb5aca02964e02fd6c9989328f5cd5",
+      "sources": [
+        "https://www.ssa.gov/oact/cola/bendpoints.html",
+        "https://www.ssa.gov/oact/cola/cbb.html"
+      ],
+      "note": "Official SSA published PIA bend points and contribution and benefit bases, 1979–2027. Replaces two legacy files."
     },
     {
       "path": "Government/SsiTaxThresholdTable.json",
@@ -93,8 +94,7 @@
     }
   ],
   "notes": [
-    "Imported Troutfin reference snapshot; not independently verified against government publications.",
-    "Review SocialSecurityWageBaseTable.json (2026 WageBase 174900) versus SocialSecurityIncomeCalculator.json (TaxableMax 184500).",
+    "SocialSecurityTable.json verified against SSA published historical tables; remaining imported Troutfin values not independently verified.",
     "ACAPremiumTable.json is a placeholder, not usable premium data."
   ]
 }
