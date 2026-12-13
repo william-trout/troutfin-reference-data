@@ -2,9 +2,9 @@
 
 Public, static reference data for My Financial Project (MFP) and Troutfin. No budget files, personal settings, household inputs or financial records belong here.
 
-## Current snapshot: 20261210-2
+## Current snapshot: 20261213-1
 
-Imported from [Retirement.Api/Data](https://github.com/william-trout/Retirement/tree/fb05b89e3cb0acd1994514838e2eb7929d5caa08/Retirement.Api/Data). Includes 14 government reference files, 3 economic/simulation defaults, and 2 strategy files. Personal or example household inputs (General.json, IncomeTable.json, ExpenseTable.json) are deliberately excluded.
+Originally imported from [Retirement.Api/Data](https://github.com/william-trout/Retirement/tree/fb05b89e3cb0acd1994514838e2eb7929d5caa08/Retirement.Api/Data). Updated for 2027 in this repository. Includes 14 government reference files, 3 economic/simulation defaults, and 2 strategy files. Personal or example household inputs (General.json, IncomeTable.json, ExpenseTable.json) are deliberately excluded.
 
 - Government/: tax, Social Security, Medicare, RMD and related reference tables
 - Inputs/: default inflation, investment return and Monte Carlo options

@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "version": "20261210-2",
-  "publishedDate": "2026-12-10",
+  "version": "20261213-1",
+  "publishedDate": "2026-12-13",
   "source": {
     "repository": "william-trout/Retirement",
     "commit": "fb05b89e3cb0acd1994514838e2eb7929d5caa08",
@@ -19,27 +19,27 @@
     },
     {
       "path": "Government/FicaRateTable.json",
-      "gitBlobSha": "ec6096e9af06850ce6f1b3280c0ef43a9fd6dd9d"
+      "gitBlobSha": "6df2514f347774c854ccb5cb4eb738c3962f6f64"
     },
     {
       "path": "Government/FPLTable.json",
-      "gitBlobSha": "7081329386120d62cfff7af25ade8de0e4e3ce75"
+      "gitBlobSha": "b205386363245962e8c5faf2796307ebc19db67f"
     },
     {
       "path": "Government/IRMAATable.json",
-      "gitBlobSha": "c51ca058d9177c7e968afad057d0df6854618a1d"
+      "gitBlobSha": "e00eedea85c847ead52a6a367c69ef9bb3c850f2"
     },
     {
       "path": "Government/MedicareAdditionalTaxThresholdTable.json",
-      "gitBlobSha": "e6e14a6cd4943e429fb944eaadb0fa8b28dee715"
+      "gitBlobSha": "dbed516d84032595e68dc8f575945e7ae92d7611"
     },
     {
       "path": "Government/NIITTable.json",
-      "gitBlobSha": "f07782fe75d46fda605592b1a0b975281eff2368"
+      "gitBlobSha": "511761f0fca81eb4ccc77213a37dd3b002a00bce"
     },
     {
       "path": "Government/QcdMaxTable.json",
-      "gitBlobSha": "d730ac9f814ea9da46bbfa8ba8952b8864fec477"
+      "gitBlobSha": "b339410d7c9528b56a47419cf8eebf4fb7b00c43"
     },
     {
       "path": "Government/RMDTable.json",
@@ -60,7 +60,7 @@
     },
     {
       "path": "Government/StandardDeductionTable.json",
-      "gitBlobSha": "574eb40ecf17a722ee11b85761d43b6a8472e9d8"
+      "gitBlobSha": "fcde824f24219196bcc67cd120ee2886b346c0ba"
     },
     {
       "path": "Government/StateTaxTable.json",
@@ -68,11 +68,11 @@
     },
     {
       "path": "Government/TaxBracketsTable.json",
-      "gitBlobSha": "7208f01350e2db755811d3ca01b7fad9221acf8a"
+      "gitBlobSha": "9d78722b7ca7a7cdd483bfd3cbd6204018e388e7"
     },
     {
       "path": "Inputs/InflationTable.json",
-      "gitBlobSha": "f1a5f556958b4ededd49b7cf9163d7f1e3b82afd"
+      "gitBlobSha": "62b426374d572620fd02dd9d0419228b1367f20f"
     },
     {
       "path": "Inputs/MonteCarloOptions.json",
@@ -80,7 +80,7 @@
     },
     {
       "path": "Inputs/ReturnCurve.json",
-      "gitBlobSha": "eb997cbaed980050fd19b8e53fd3bf2b564beef1"
+      "gitBlobSha": "c17a2ac23b268f9b2a45080f0a89783dcd23d6f1"
     },
     {
       "path": "Strategy/MonteCarloSettings.json",
@@ -95,6 +95,7 @@
   ],
   "notes": [
     "SocialSecurityTable.json verified against SSA published historical tables; remaining imported Troutfin values not independently verified.",
-    "ACAPremiumTable.json is a placeholder, not usable premium data."
+    "ACAPremiumTable.json is a placeholder, not usable premium data.",
+    "Snapshot 20261213-1 includes 2027 reference updates committed in this repository; the source field identifies the original Retirement import. Updated values have not been independently verified."
   ]
 }
