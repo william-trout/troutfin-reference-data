@@ -2,5 +2,9 @@
 	{
 		"Year": 2026,
 		"ExpectedReturn": 0.04000
+	},
+	{
+		"Year": 2027,
+		"ExpectedReturn": 0.05000
 	}
 ]
