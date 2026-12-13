@@ -8,5 +8,15 @@
 		"AdditionalMedicare": 0.009,
 		"SelfEmploymentSocialSecurity": 0.124,
 		"SelfEmploymentMedicare": 0.029
+	},
+	{
+		"Year": 2027,
+		"EmployeeSocialSecurity": 0.062,
+		"EmployerSocialSecurity": 0.062,
+		"EmployeeMedicare": 0.0145,
+		"EmployerMedicare": 0.0145,
+		"AdditionalMedicare": 0.009,
+		"SelfEmploymentSocialSecurity": 0.124,
+		"SelfEmploymentMedicare": 0.029
 	}
 ]
