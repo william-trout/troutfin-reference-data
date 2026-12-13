@@ -4,5 +4,11 @@
 		"HouseholdSize": 1,
 		"Base": 15960,
 		"PerPerson": 5680
+	},
+	{
+		"Year": 2027,
+		"HouseholdSize": 1,
+		"Base": 15960,
+		"PerPerson": 5680
 	}
 ]
