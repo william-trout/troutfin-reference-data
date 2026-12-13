@@ -11,12 +11,12 @@
 	},
 	{
 		"Year": 2027,
-		"EmployeeSocialSecurity": 0.062,
-		"EmployerSocialSecurity": 0.062,
+		"EmployeeSocialSecurity": 0.0765,
+		"EmployerSocialSecurity": 0.0765,
 		"EmployeeMedicare": 0.0145,
 		"EmployerMedicare": 0.0145,
 		"AdditionalMedicare": 0.009,
-		"SelfEmploymentSocialSecurity": 0.124,
+		"SelfEmploymentSocialSecurity": 0.153,
 		"SelfEmploymentMedicare": 0.029
 	}
 ]
