@@ -198,4 +198,196 @@
 		"Lower": 768700.00,
 		"Upper": 99999999.00
 	}
+	,
+	{
+		"Year": 2027,
+		"FilingStatus": "Single",
+		"Rate": 0.10,
+		"Lower": 0.00,
+		"Upper": 12800.99
+	}
+	,
+	{
+		"Year": 2027,
+		"FilingStatus": "Single",
+		"Rate": 0.12,
+		"Lower": 12801.00,
+		"Upper": 52025.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Single",
+		"Rate": 0.22,
+		"Lower": 52026.00,
+		"Upper": 109125.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Single",
+		"Rate": 0.24,
+		"Lower": 109126.00,
+		"Upper": 208325.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Single",
+		"Rate": 0.32,
+		"Lower": 208326.00,
+		"Upper": 264550.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Single",
+		"Rate": 0.35,
+		"Lower": 264511.00,
+		"Upper": 661375.00
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Single",
+		"Rate": 0.37,
+		"Lower": 661375.01,
+		"Upper": 99999999.00
+	},
+
+	{
+		"Year": 2026,
+		"FilingStatus": "Mfs",
+		"Rate": 0.10,
+		"Lower": 0.00,
+		"Upper": 12800.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfs",
+		"Rate": 0.12,
+		"Lower": 12801.00,
+		"Upper": 52025.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfs",
+		"Rate": 0.22,
+		"Lower": 52026.00,
+		"Upper": 109125.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfs",
+		"Rate": 0.24,
+		"Lower": 109126.00,
+		"Upper": 208325.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfs",
+		"Rate": 0.32,
+		"Lower": 208326.00,
+		"Upper": 264550.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfs",
+		"Rate": 0.35,
+		"Lower": 264551.00,
+		"Upper": 396825.00
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfs",
+		"Rate": 0.37,
+		"Lower": 396825.01,
+		"Upper": 99999999.00
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Hoh",
+		"Rate": 0.12,
+		"Lower": 12801.00,
+		"Upper": 52025.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Hoh",
+		"Rate": 0.22,
+		"Lower": 52026.00,
+		"Upper": 109125.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Hoh",
+		"Rate": 0.24,
+		"Lower": 109126.00,
+		"Upper": 208325.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Hoh",
+		"Rate": 0.32,
+		"Lower": 208326.00,
+		"Upper": 264550.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Hoh",
+		"Rate": 0.35,
+		"Lower": 264511.00,
+		"Upper": 661375.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Hoh",
+		"Rate": 0.37,
+		"Lower": 661375.00,
+		"Upper": 99999999.00
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfj",
+		"Rate": 0.10,
+		"Lower": 0.00,
+		"Upper": 25600.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfj",
+		"Rate": 0.12,
+		"Lower": 25061.00,
+		"Upper": 104050.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfj",
+		"Rate": 0.22,
+		"Lower": 104051.00,
+		"Upper": 218250.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfj",
+		"Rate": 0.24,
+		"Lower": 218251.00,
+		"Upper": 416650.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfj",
+		"Rate": 0.32,
+		"Lower": 416651.00,
+		"Upper": 529100.99
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfj",
+		"Rate": 0.35,
+		"Lower": 529101.00,
+		"Upper": 793650.00
+	},
+	{
+		"Year": 2027,
+		"FilingStatus": "Mfj",
+		"Rate": 0.37,
+		"Lower": 793650.01,
+		"Upper": 99999999.00
+	}	
 ]
